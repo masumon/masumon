@@ -17,7 +17,7 @@
 [![ABO Enterprise](https://img.shields.io/badge/ABO%20Enterprise-aboenterprise.com-F2B705?style=for-the-badge&logoColor=101E4A)](https://www.aboenterprise.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mumainahmed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mumainahmed/)
 [![Fiverr](https://img.shields.io/badge/Fiverr-mumain__sumon-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/mumain_sumon)
-[![Email](https://img.shields.io/badge/Email-info%40aboenterprise.com-12B5D6?style=for-the-badge&logoColor=white)](mailto:info@aboenterprise.com)
+[![Email](https://img.shields.io/badge/Email-info%40aboenterprise.com-12B5D6?style=for-the-badge&logoColor=white)](mailto:info@aboenterprise.com)[![Email](https://img.shields.io/badge/Email-mumain%40aboenterprise.com-F2B705?style=for-the-badge&logoColor=101E4A)](mailto:mumain@aboenterprise.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801825007977)
 
 </div>
@@ -104,7 +104,7 @@ No fixed price list — first I understand the problem, we clarify the scope tog
 <div align="center">
 
 [![Start with my portfolio](https://img.shields.io/badge/Start%20with%20my%20portfolio-mumain.aboenterprise.com-101E4A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mumain.aboenterprise.com)
-[![Email me](https://img.shields.io/badge/Email-info%40aboenterprise.com-F2B705?style=for-the-badge&logoColor=101E4A)](mailto:info@aboenterprise.com)
+[![Email me](https://img.shields.io/badge/Email-info%40aboenterprise.com-F2B705?style=for-the-badge&logoColor=101E4A)](mailto:info@aboenterprise.com)[![Email](https://img.shields.io/badge/Email-mumain%40aboenterprise.com-F2B705?style=for-the-badge&logoColor=101E4A)](mailto:mumain@aboenterprise.com)
 
 **Mumain Ahmed (Sumon)** · Founder, ABO Enterprise · Beanibazar, Sylhet, Bangladesh
 
